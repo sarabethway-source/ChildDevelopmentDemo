@@ -1,0 +1,12 @@
+{
+  "name": "mygoals-child-development-tracker",
+  "version": "1.0.0",
+  "description": "Child Development Tracker Progressive Web App",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "build": "echo 'No build step required for static site'"
+  },
+  "keywords": ["pwa", "child-development", "parenting", "tracker"],
+  "author": "Sara Beth Way",
+  "license": "MIT"
+}
