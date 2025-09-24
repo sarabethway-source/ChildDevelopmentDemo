@@ -1,0 +1,40 @@
+ALTERNATIVE SOLUTIONS FOR DEPLOYMENT
+====================================
+
+Since Vercel's third-party import needs a Git URL, here are easier alternatives:
+
+1. SURGE.SH (Super Simple - Works in Terminal)
+   ----------------------------------------
+   Run this command in Terminal:
+   cd ~/Desktop/OneUpIQ-Deploy && npx surge
+
+   Just press Enter a few times and you'll get a link!
+
+2. GITHUB PAGES (Free Hosting)
+   --------------------------
+   - Go to: https://github.com/new
+   - Create a repository named: username.github.io (replace 'username' with your GitHub username)
+   - Upload your files
+   - Your site will be at: https://username.github.io
+
+3. REPLIT (No Setup Required)
+   -------------------------
+   - Go to: https://replit.com
+   - Click "Create Repl"
+   - Choose "HTML, CSS, JS"
+   - Upload your index.html
+   - Click "Run"
+
+4. CODEPEN (Instant)
+   ----------------
+   - Go to: https://codepen.io
+   - Create new Pen
+   - Paste your HTML
+   - Get instant link
+
+5. DIRECT FILE SHARING
+   ------------------
+   - Upload to Google Drive
+   - Share link with "Anyone with link"
+   - Or use Dropbox public link
+

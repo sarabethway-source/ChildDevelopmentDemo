@@ -1,0 +1,35 @@
+SUPER SIMPLE DEPLOYMENT INSTRUCTIONS
+=====================================
+
+Since automated deployment requires account access, here are your options:
+
+OPTION 1: Vercel Web Upload (Easiest - 2 minutes)
+---------
+1. Go to: https://vercel.com
+2. Sign up/Log in with your email
+3. Click "Add New..." → "Project"
+4. Look for "Upload" option
+5. Drag the "ChildDevelopmentApp" folder from your desktop
+6. Click "Deploy"
+7. Done! You'll get a link like: https://your-app.vercel.app
+
+OPTION 2: Netlify Drop (Alternative - 1 minute)
+---------
+1. Go to: https://app.netlify.com/drop
+2. NO SIGNUP NEEDED!
+3. Drag the "ChildDevelopmentApp" folder onto the page
+4. Done! Instant link!
+
+OPTION 3: Surge.sh (Command Line - No Browser)
+---------
+If you prefer command line:
+1. In Terminal, run: npx surge
+2. Press Enter for project path
+3. Choose a domain name
+4. Done!
+
+Your app files are ready in:
+/Users/sarabethway/ChildDevelopmentApp/
+
+The app is called "One Up IQ" and is a Child Development Tracker.
+

@@ -1,0 +1,19 @@
+COMMANDS TO PUSH TO GITHUB
+==========================
+
+Replace YOUR-USERNAME with your actual GitHub username:
+
+1. Add the remote repository:
+git remote add origin https://github.com/YOUR-USERNAME/child-development-app-fixed.git
+
+2. Set the branch name:
+git branch -M main
+
+3. Push to GitHub:
+git push -u origin main
+
+After pushing, your repository URL will be:
+https://github.com/YOUR-USERNAME/child-development-app-fixed
+
+Use this URL in Vercel's import!
+
